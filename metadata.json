@@ -1,0 +1,5 @@
+{
+  "name": "SwiftPOS - Offline Retail Billing",
+  "description": "A production-ready, offline-first Point of Sale system with barcode scanning and receipt printing.",
+  "requestFramePermissions": ["camera", "bluetooth"]
+}
